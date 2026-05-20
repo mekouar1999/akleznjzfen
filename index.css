@@ -1,0 +1,87 @@
+h1{
+    justify-content: center;
+    display: flex;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.formconnexion{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+.btnco{
+    color: #58604c;
+    background-color: #acb792;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 100%;
+}
+.btninsc{
+     color: #58604c;
+    background-color: #ffffff;
+    border: 2px solid rgb(210, 199, 199);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold; 
+    width: 100%;
+}
+
+.btninsc:hover{
+    background-color: #dbddd8;
+    border: 2px solid gray;
+    transition: 1s ease-in-out;
+    cursor: pointer;
+}
+
+.btnco2:hover{
+    box-shadow: 1px 0px 7px 1px;
+    transition: 0.4s ease-in-out;
+}
+
+.formconnexion input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #8f9388;
+    width: 90%
+}
+
+.formconnexion button{
+    width: 100%;
+}
+
+.formulaire{
+    width: 300px;
+    padding: 2rem;
+    box-shadow: 0px 1px 20px 0px #e4d8c9;
+
+        border-radius: 20px;
+
+   }
+
+   .mamanoeil{
+    display: flex;
+    align-items: center;
+    width: 100%;
+   }
+
+   .oeil{
+    margin-left: -2rem;
+   }
+
+   .formmaman{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+   }
